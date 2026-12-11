@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FAF9F6] text-[#18181B] dark:bg-[#0F1115] dark:text-[#F3F4F6];
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom thin scrollbars for analytical tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f1ec;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1cec4;
+  border-radius: 2px;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #0f1115;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #262a34;
+}
