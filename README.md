@@ -4,6 +4,12 @@ An interactive macroeconomic nowcasting and model-comparison dashboard built wit
 
 The application ingests live historical **Eurozone HICP inflation**, **ECB Deposit Facility Rate**, **US Effective Federal Funds Rate**, and **EUR/USD spot exchange rate** series directly from public **ECB Data Portal** and **FRED** CSV endpoints (no API keys required), compares **SARIMA** against **Direct Multi-Horizon XGBoost** with **95% confidence intervals**, and evaluates both models via leakage-free **expanding-window walk-forward backtesting**.
 
+## Dashboard Preview
+
+| Editorial Light Theme | Charcoal Dark Theme |
+| :---: | :---: |
+| ![Eurozone Macro Nowcaster — Light Theme](docs/dashboard-light.png) | ![Eurozone Macro Nowcaster — Dark Theme](docs/dashboard-dark.png) |
+
 ---
 
 ## Project Structure
